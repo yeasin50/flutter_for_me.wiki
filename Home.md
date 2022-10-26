@@ -1,4 +1,4 @@
-Welcome to the flutter_diu wiki!
+Welcome to the [flutter_diu](https://t.me/flutter_diu) wiki!
 
 We like to start from 0 and build some App. You can check the [flutter_roadmap](https://github.com/olexale/flutter_roadmap)
 
